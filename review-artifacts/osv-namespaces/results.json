@@ -1,0 +1,138 @@
+{
+  "go_version": "go1.27.4 windows/amd64",
+  "synthetic": true,
+  "network_transport": "in-memory RoundTripper only; no sockets or live OSV calls",
+  "fixture_sha256": "86ba2cdffa6c62e0ebd85091855400d1dd74a491972ba65564fde5414ae53e9b",
+  "sources": {
+    "base": "af8abdb5e1a4823f7c2afa1b5fddcbba7fc2e98f",
+    "head": "dff9e0e20cfc825e107893efbf5642047d46f614"
+  },
+  "runs": {
+    "base": {
+      "cases": [
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/scoped_npm_without_advisory_purl/metadata=false",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/scoped_npm_without_advisory_purl/metadata=true",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/Go_module_without_advisory_purl/metadata=false",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/Go_module_without_advisory_purl/metadata=true",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/scoped_npm_with_advisory_purl/metadata=false",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/scoped_npm_with_advisory_purl/metadata=true",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/Go_module_with_advisory_purl/metadata=false",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/Go_module_with_advisory_purl/metadata=true",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/unscoped_npm/metadata=false",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/unscoped_npm/metadata=true",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/Maven_namespace/metadata=false",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/Maven_namespace/metadata=true",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/Alpine_distro/metadata=false",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/Alpine_distro/metadata=true",
+          "Action": "pass"
+        }
+      ],
+      "pass": 14,
+      "fail": 0,
+      "raw_log_sha256": "0c61fd5224bdc6839bb8b3c0fe0e6a22e45d4269fc5fb18bec2a1a885889ee08"
+    },
+    "head": {
+      "cases": [
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/scoped_npm_without_advisory_purl/metadata=false",
+          "Action": "fail"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/scoped_npm_without_advisory_purl/metadata=true",
+          "Action": "fail"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/Go_module_without_advisory_purl/metadata=false",
+          "Action": "fail"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/Go_module_without_advisory_purl/metadata=true",
+          "Action": "fail"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/scoped_npm_with_advisory_purl/metadata=false",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/scoped_npm_with_advisory_purl/metadata=true",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/Go_module_with_advisory_purl/metadata=false",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/Go_module_with_advisory_purl/metadata=true",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/unscoped_npm/metadata=false",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/unscoped_npm/metadata=true",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/Maven_namespace/metadata=false",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/Maven_namespace/metadata=true",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/Alpine_distro/metadata=false",
+          "Action": "pass"
+        },
+        {
+          "Test": "TestReviewEvaluateOSVNamespace/Alpine_distro/metadata=true",
+          "Action": "pass"
+        }
+      ],
+      "pass": 10,
+      "fail": 4,
+      "raw_log_sha256": "f6b1fa25d52841b89502e4ad69b5de0672176043bcdbd7650b471bf23c392523"
+    }
+  }
+}
